@@ -17,7 +17,7 @@ public enum Size: Int, Comparable {
     case screen4_7Inch
     /// iPhone 12 Mini
     case screen5_4Inch
-    ///iPhone Duo outer display
+    /// iPhone Duo outer display
     case screen5_4Inch_2
     /// iPhone 6+, 6s+, 7+, 8+
     case screen5_5Inch
